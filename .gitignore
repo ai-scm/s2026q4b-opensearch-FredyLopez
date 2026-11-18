@@ -1,0 +1,11 @@
+# Secrets
+.env
+
+# Local data
+data/
+*.log
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
