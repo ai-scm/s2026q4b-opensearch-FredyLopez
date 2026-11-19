@@ -264,16 +264,15 @@ Se insertaron 20 documentos en el índice `catalogo_cursos`, utilizando la API `
 
 **En 6.3, después del primer párrafo:**
 
-````markdown
 Fragmento del `_bulk` utilizado (los 20 documentos siguen el mismo formato):
 
-````json
+```json
 POST _bulk
 {"index":{"_index":"catalogo_cursos","_id":"1"}}
 {"id":1,"nombre":"Introducción a Python","tecnologia":"Python","nivel":"Principiante","modalidad":"Virtual","ciudad":"Bogotá","precio":150000,"duracion_horas":40,"fecha_inicio":"2026-12-01","disponible":true}
 {"index":{"_index":"catalogo_cursos","_id":"2"}}
 {"id":2,"nombre":"Python para análisis de datos","tecnologia":"Python","nivel":"Intermedio","modalidad":"Virtual","ciudad":"Medellín","precio":280000,"duracion_horas":60,"fecha_inicio":"2026-12-05","disponible":true}
-``
+```
 
 **Verificación de la carga**
 
@@ -281,8 +280,7 @@ Se utilizó la consulta:
 
 ```http
 GET catalogo_cursos/_count
-````
-````
+```
 
 El resultado confirmó la existencia de 20 documentos en el índice.
 
